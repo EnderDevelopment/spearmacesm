@@ -1,0 +1,13 @@
+name: SpearMace
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  spearmace:
+    description: Manage the SpearMace SMP game.
+    usage: /spearmace start
+    permission: spearmace.admin
+permissions:
+  spearmace.admin:
+    description: Allows starting the SpearMace SMP game.
+    default: op

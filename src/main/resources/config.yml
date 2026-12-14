@@ -1,0 +1,26 @@
+# SpearMace SMP configuration
+
+# Broadcast message shown when the game starts.
+# {player} is replaced with the name of the player who started the game.
+broadcast:
+  prefix: "&#FF5555&l[SpearMace]&r "
+  message: "&#FFAA00SpearMace SMP has started! &#FFFF55Fight with your mace and spear, {player} has begun the game!"
+  join-message: "&#55FFFF{player} joined the battle and received a mace and spear!"
+  death-message: "&#FF5555{player} died and received a fresh mace and spear!"
+
+# Kit items. "tier" entries map a tier level to the custom model data id.
+# You can change the custom-model-data number per tier so resource pack
+# textures change as the tier rises.
+kit:
+  mace:
+    tiers:
+      1: 1001
+      2: 1002
+      3: 1003
+  spear:
+    tiers:
+      1: 2001
+      2: 2002
+      3: 2003
+  # Default starting tier for new kits.
+  default-tier: 1
